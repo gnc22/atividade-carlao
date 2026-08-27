@@ -1,0 +1,50 @@
+/* Campo de texto (Nome) */
+.input-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.input-text-label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.2px;
+  color: var(--text-h);
+}
+
+.input-text-campo {
+  width: 100%;
+  padding: 10px 12px;
+  box-sizing: border-box;
+
+  font: inherit;
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--text-h);
+  background: var(--bg);
+
+  border: 2px solid var(--border);
+  border-radius: 8px;
+  transition: border-color 0.2s;
+}
+
+.input-text-campo::placeholder {
+  color: var(--text);
+}
+
+.input-text-campo:hover {
+  border-color: var(--accent-border);
+}
+
+.input-text-campo:focus-visible {
+  outline: none;
+  border-color: var(--accent);
+}
+
+/* required: so marca em vermelho depois que o usuario mexeu no campo */
+.input-text-campo:user-invalid {
+  border-color: #e5484d;
+}
